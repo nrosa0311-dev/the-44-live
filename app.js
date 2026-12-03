@@ -502,8 +502,11 @@ function splitTitle(t){
 function eventRow(ev){
   const f=fmtDate(ev.date); const s=splitTitle(ev.title);
   const tag=ev.tag?`<span class="etag">${ev.tag}</span>`:'';
+  const alt=String(ev.title||'').replace(/"/g,'&quot;');
+  const thumb=`<div class="ethumb"><img loading="lazy" src="${ev.flyer || 'assets/logo.png'}" alt="${alt} flyer"></div>`;
   return `<div class="erow reveal">
     <div class="edate"><div class="dow">${f.dow}</div><div class="dnum">${f.dnum}</div><div class="mon">${f.mon}</div></div>
+    ${thumb}
     <div class="einfo"><div class="ehead">${s.head}${tag}</div>${s.sup?`<div class="esupport">${s.sup}</div>`:''}
       <div class="etime">${IC.clock} Doors ${ev.time}</div></div>
     <div class="eticket"><a href="${ev.url || CONFIG.posh}" target="_blank" rel="noopener" class="btn btn-led btn-sm" data-vibe="you will always feel good if your intentions are good"><img class="led-logo" src="assets/logo.png" alt="" width="18" height="18">Get Tickets</a></div>
