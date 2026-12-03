@@ -676,7 +676,7 @@ footer.site{background:#000;border-top:1px solid var(--line);padding:60px 28px 3
 @keyframes bmping{0%{box-shadow:0 0 0 0 rgba(226,27,44,.55)}70%{box-shadow:0 0 0 20px rgba(226,27,44,0)}100%{box-shadow:0 0 0 0 rgba(226,27,44,0)}}
 /* ---------- game nights / leagues ---------- */
 #games{background:linear-gradient(180deg,var(--ink),#0c0809)}
-.games-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.games-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:760px;margin:0 auto}
 .game-card{position:relative;background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:30px 28px;transition:.4s var(--ease);overflow:hidden}
 .game-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--crimson-bright);transform:scaleY(0);transform-origin:top;transition:.4s var(--ease)}
 .game-card:hover{transform:translateY(-5px);border-color:rgba(226,27,44,.4);background:var(--ink-3)}
