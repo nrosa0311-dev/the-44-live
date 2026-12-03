@@ -524,7 +524,7 @@ function renderEventSections(){
     list.innerHTML=html||'<p class="sec-sub">New shows dropping soon. Check back.</p>';
   }
   const teaser=document.getElementById('events-teaser');
-  if(teaser) teaser.innerHTML=upcoming.slice(0,4).map(eventRow).join('');
+  if(teaser) teaser.innerHTML=upcoming.map(eventRow).join('');
   renderFlyers();
   // on the initial call the reveal observer doesn't exist yet (nodes get observed
   // by the global observeReveals() at the end of this file); on async re-renders it does
